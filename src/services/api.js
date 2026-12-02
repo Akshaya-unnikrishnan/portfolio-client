@@ -2,7 +2,7 @@
 import axios from 'axios';
 
 const API = axios.create({
-  baseURL: 'https://portfolio-server-5-s249.onrender.com/db',
+  baseURL: 'https://portfolio-server-5-s249.onrender.com',
   timeout: 10000
 });
 
